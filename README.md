@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020a04,35:04170a,70:072611,100:020a04&height=250&section=header&text=NUVAAF%20A%20N&fontSize=62&fontColor=00ff66&animation=fadeIn&fontAlignY=40&desc=](https://capsule-render.vercel.app/api?type=waving&color=0:020a04,35:04170a,70:072611,100:020a04&height=250&section=header&text=NUVAAF%20A%20N&fontSize=62&fontColor=00ff66&animation=fadeIn&fontAlignY=40&desc=)◈%20Prompt%20Engineer%20@%20eCyLabs%20◈%20LLM%20Workflow%20Architect%20◈%20n8n%20Developer%20◈&descAlignY=58&descSize=14&descColor=39ff14" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020a04,35:04170a,70:072611,100:020a04&height=250&section=header&text=NUVAAF%20A%20N&fontSize=62&fontColor=00ff66&animation=fadeIn&fontAlignY=40&desc=Prompt%20Engineer%20at%20eCyLabs%20%7C%20LLM%20Workflow%20Architect%20%7C%20n8n%20Developer&descAlignY=58&descSize=14&descColor=39ff14" />
 
 </div>
 
@@ -44,7 +44,7 @@
 
 <div align="center">
 
-[![eCyLabs](https://img.shields.io/badge/PROMPT_ENGINEER-00ff66?style=for-the-badge&logo=google-gemini&logoColor=020a04)]([https://github.com/nuvaaf2](https://github.com/nuvaaf2))
+[![eCyLabs](https://img.shields.io/badge/PROMPT_ENGINEER-00ff66?style=for-the-badge&logo=google-gemini&logoColor=020a04)](https://github.com/nuvaaf2)
 [![Company](https://img.shields.io/badge/eCyLabs_·_Coimbatore,_TN-020a04?style=for-the-badge&color=051208)]()
 [![Timeline](https://img.shields.io/badge/JUN_2026_—_NOV_2026-020a04?style=for-the-badge&color=082410)]()
 
@@ -134,21 +134,21 @@
 ## `[PKG]` ◈ TECH ARSENAL
 
 <p align="center">
-  <img src="[https://img.shields.io/badge/Google%20Gemini-020a04?style=for-the-badge&logo=googlegemini&logoColor=00ff66](https://img.shields.io/badge/Google%20Gemini-020a04?style=for-the-badge&logo=googlegemini&logoColor=00ff66)" />
-  <img src="[https://img.shields.io/badge/Anthropic%20Claude-020a04?style=for-the-badge&logo=anthropic&logoColor=00ff66](https://img.shields.io/badge/Anthropic%20Claude-020a04?style=for-the-badge&logo=anthropic&logoColor=00ff66)" />
-  <img src="[https://img.shields.io/badge/Ollama%20%2F%20Llama-020a04?style=for-the-badge&logo=meta&logoColor=39ff14](https://img.shields.io/badge/Ollama%20%2F%20Llama-020a04?style=for-the-badge&logo=meta&logoColor=39ff14)" />
-  <img src="[https://img.shields.io/badge/n8n-020a04?style=for-the-badge&logo=n8n&logoColor=00ff66](https://img.shields.io/badge/n8n-020a04?style=for-the-badge&logo=n8n&logoColor=00ff66)" />
-  <img src="[https://img.shields.io/badge/Python-020a04?style=for-the-badge&logo=python&logoColor=39ff14](https://img.shields.io/badge/Python-020a04?style=for-the-badge&logo=python&logoColor=39ff14)" />
-  <img src="[https://img.shields.io/badge/FastAPI-020a04?style=for-the-badge&logo=fastapi&logoColor=00ff66](https://img.shields.io/badge/FastAPI-020a04?style=for-the-badge&logo=fastapi&logoColor=00ff66)" />
-  <img src="[https://img.shields.io/badge/Docker-020a04?style=for-the-badge&logo=docker&logoColor=39ff14](https://img.shields.io/badge/Docker-020a04?style=for-the-badge&logo=docker&logoColor=39ff14)" />
-  <img src="[https://img.shields.io/badge/Linux%20(Debian)-020a04?style=for-the-badge&logo=debian&logoColor=00ff66](https://img.shields.io/badge/Linux%20(Debian)-020a04?style=for-the-badge&logo=debian&logoColor=00ff66)" />
-  <img src="[https://img.shields.io/badge/Ansible-020a04?style=for-the-badge&logo=ansible&logoColor=39ff14](https://img.shields.io/badge/Ansible-020a04?style=for-the-badge&logo=ansible&logoColor=39ff14)" />
-  <img src="[https://img.shields.io/badge/AWS%20EC2%20%2F%20S3-020a04?style=for-the-badge&logo=amazonwebservices&logoColor=00ff66](https://img.shields.io/badge/AWS%20EC2%20%2F%20S3-020a04?style=for-the-badge&logo=amazonwebservices&logoColor=00ff66)" />
-  <img src="[https://img.shields.io/badge/Azure%20AI-020a04?style=for-the-badge&logo=microsoftazure&logoColor=39ff14](https://img.shields.io/badge/Azure%20AI-020a04?style=for-the-badge&logo=microsoftazure&logoColor=39ff14)" />
-  <img src="[https://img.shields.io/badge/Node.js-020a04?style=for-the-badge&logo=nodedotjs&logoColor=00ff66](https://img.shields.io/badge/Node.js-020a04?style=for-the-badge&logo=nodedotjs&logoColor=00ff66)" />
-  <img src="[https://img.shields.io/badge/JavaScript-020a04?style=for-the-badge&logo=javascript&logoColor=39ff14](https://img.shields.io/badge/JavaScript-020a04?style=for-the-badge&logo=javascript&logoColor=39ff14)" />
-  <img src="[https://img.shields.io/badge/MariaDB%20%2F%20MySQL-020a04?style=for-the-badge&logo=mariadb&logoColor=00ff66](https://img.shields.io/badge/MariaDB%20%2F%20MySQL-020a04?style=for-the-badge&logo=mariadb&logoColor=00ff66)" />
-  <img src="[https://img.shields.io/badge/MongoDB-020a04?style=for-the-badge&logo=mongodb&logoColor=39ff14](https://img.shields.io/badge/MongoDB-020a04?style=for-the-badge&logo=mongodb&logoColor=39ff14)" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-020a04?style=for-the-badge&logo=googlegemini&logoColor=00ff66" />
+  <img src="https://img.shields.io/badge/Anthropic%20Claude-020a04?style=for-the-badge&logo=anthropic&logoColor=00ff66" />
+  <img src="https://img.shields.io/badge/Ollama%20%2F%20Llama-020a04?style=for-the-badge&logo=meta&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/n8n-020a04?style=for-the-badge&logo=n8n&logoColor=00ff66" />
+  <img src="https://img.shields.io/badge/Python-020a04?style=for-the-badge&logo=python&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/FastAPI-020a04?style=for-the-badge&logo=fastapi&logoColor=00ff66" />
+  <img src="https://img.shields.io/badge/Docker-020a04?style=for-the-badge&logo=docker&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Linux%20(Debian)-020a04?style=for-the-badge&logo=debian&logoColor=00ff66" />
+  <img src="https://img.shields.io/badge/Ansible-020a04?style=for-the-badge&logo=ansible&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/AWS%20EC2%20%2F%20S3-020a04?style=for-the-badge&logo=amazonwebservices&logoColor=00ff66" />
+  <img src="https://img.shields.io/badge/Azure%20AI-020a04?style=for-the-badge&logo=microsoftazure&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/Node.js-020a04?style=for-the-badge&logo=nodedotjs&logoColor=00ff66" />
+  <img src="https://img.shields.io/badge/JavaScript-020a04?style=for-the-badge&logo=javascript&logoColor=39ff14" />
+  <img src="https://img.shields.io/badge/MariaDB%20%2F%20MySQL-020a04?style=for-the-badge&logo=mariadb&logoColor=00ff66" />
+  <img src="https://img.shields.io/badge/MongoDB-020a04?style=for-the-badge&logo=mongodb&logoColor=39ff14" />
 </p>
 
 ---
@@ -207,26 +207,3 @@
 
     ╔══════════════════════════════════════════════════════════╗
     ║                                                          ║
-    ║   > INITIATING HANDSHAKE...                              ║
-    ║   > TARGET   : Prompt Engineering · AI Systems · Backend ║
-    ║   > LOCATION : Coimbatore, Tamil Nadu, India             ║
-    ║   > EMAIL    : nuwaaf2@gmail.com                         ║
-    ║   > ENDPOINT : linkedin.com/in/nuvaaf-a-n-0b53a5341      ║
-    ║   > SIGNAL   : [ ■■■■■■■■■■ ] STRONG                     ║
-    ║                                                          ║
-    ╚══════════════════════════════════════════════════════════╝
-
-<div align="center">
-
-[![◈ LINKEDIN](https://img.shields.io/badge/◈_CONNECT_ON_LINKEDIN-00ff66?style=for-the-badge&logo=linkedin&logoColor=020a04)]([https://www.linkedin.com/in/nuvaaf-a-n-0b53a5341/](https://www.linkedin.com/in/nuvaaf-a-n-0b53a5341/))
-[![◈ EMAIL](https://img.shields.io/badge/◈_SEND_EMAIL-020a04?style=for-the-badge&logo=gmail&logoColor=00ff66)](mailto:nuwaaf2@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020a04,50:072611,100:020a04&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:020a04,50:072611,100:020a04&height=130&section=footer)" />
-
-</div>
